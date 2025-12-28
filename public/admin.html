@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>2055 荒漠終焉_中控台 v2.1</title>
+    <title>2055 荒漠終焉_中控台 v2.4</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
 
     <link rel="stylesheet" href="css/admin.css">
@@ -44,7 +45,7 @@
         <header class="h-14 border-b border-gray-800 flex justify-between items-center px-6 bg-[#050505] z-50">
             <div class="flex items-center gap-3">
                 <i class="fas fa-terminal text-orange-500 text-xl"></i>
-                <h1 class="text-lg font-bold tracking-widest text-white">EOD_ADMIN <span class="text-xs text-gray-500">v2.1</span></h1>
+                <h1 class="text-lg font-bold tracking-widest text-white">EOD_ADMIN <span class="text-xs text-gray-500">v2.4</span></h1>
             </div>
             <div class="flex items-center gap-4 text-xs">
                 <span class="text-green-500"><i class="fas fa-circle text-[8px] animate-pulse"></i> 資料庫連線中</span>
@@ -83,7 +84,6 @@
     <div id="modalContainer" class="fixed inset-0 modal-overlay hidden z-[100] flex items-center justify-center p-4">
         </div>
 
-    <script src="js/gamedata.js"></script>
     <script src="js/admin.js"></script>
 </body>
 </html>
