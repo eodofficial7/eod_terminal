@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2055 荒漠終焉_中控台 v2.1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="h-screen flex flex-col">
+
+    <div id="loginScreen" class="login-container">
+        <div class="panel-box p-8 w-96 border-orange-500 border-2 shadow-[0_0_20px_rgba(255,170,0,0.2)]">
+            <div class="text-center mb-6">
+                <i class="fas fa-biohazard text-orange-500 text-4xl mb-2"></i>
+                <h1 class="text-2xl font-bold text-white tracking-widest">荒漠終焉_中控台</h1>
+                <p class="text-xs text-gray-500 mt-1">SYSTEM ACCESS REQUEST</p>
+            </div>
+            <form id="adminLoginForm" class="space-y-4">
+                <div>
+                    <label class="text-xs text-gray-400">管理員帳號 (Admin ID)</label>
+                    <input type="text" id="adminId" class="input-dark text-center tracking-widest" value="root" placeholder="ID">
+                </div>
+                <div>
+                    <label class="text-xs text-gray-400">存取密鑰 (Password)</label>
+                    <input type="password" id="adminPass" class="input-dark text-center tracking-widest" value="admin123" placeholder="KEY">
+                </div>
+                <button type="submit" class="w-full bg-orange-600 text-black font-bold py-3 rounded hover:bg-orange-500 transition-all mt-4">
+                    <i class="fas fa-unlock-alt mr-2"></i> 連線系統
+                </button>
+                <div class="text-[10px] text-gray-600 text-center mt-2">
+                    測試帳號: root / admin123
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="appContainer" class="hidden flex-col h-full w-full">
+        <header class="h-14 border-b border-gray-800 flex justify-between items-center px-6 bg-[#050505] z-50">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-terminal text-orange-500 text-xl"></i>
+                <h1 class="text-lg font-bold tracking-widest text-white">EOD_ADMIN <span class="text-xs text-gray-500">v2.1</span></h1>
+            </div>
+            <div class="flex items-center gap-4 text-xs">
+                <span class="text-green-500"><i class="fas fa-circle text-[8px] animate-pulse"></i> 資料庫連線中</span>
+                <span class="text-gray-400">管理員: <span id="currentAdminName">--</span></span>
+                <button onclick="logout()" class="text-red-500 hover:text-red-400"><i class="fas fa-power-off"></i> 登出</button>
+            </div>
+        </header>
+
+        <div class="flex flex-1 overflow-hidden">
+            <aside class="w-64 bg-[#0a0a0a] border-r border-gray-800 flex flex-col overflow-y-auto shrink-0">
+                <div class="py-4">
+                    <div class="px-4 mb-2 text-xs font-bold text-gray-600 uppercase">核心管理 (Core)</div>
+                    <div class="sidebar-link active" onclick="nav('dashboard')" data-tab="dashboard"><i class="fas fa-tachometer-alt w-6"></i> 系統總覽</div>
+                    <div class="sidebar-link" onclick="nav('users')" data-tab="users"><i class="fas fa-users w-6"></i> 玩家管理 (啟用/編輯)</div>
+                    <div class="sidebar-link" onclick="nav('war')" data-tab="war"><i class="fas fa-chess-knight w-6"></i> 戰局與賽季</div>
+                    
+                    <div class="px-4 mt-6 mb-2 text-xs font-bold text-gray-600 uppercase">遊戲內容 (Content)</div>
+                    <div class="sidebar-link" onclick="nav('battles')" data-tab="battles"><i class="fas fa-skull w-6"></i> 共鬥戰場設定</div>
+                    <div class="sidebar-link" onclick="nav('missions')" data-tab="missions"><i class="fas fa-scroll w-6"></i> 任務系統</div>
+                    <div class="sidebar-link" onclick="nav('approval')" data-tab="approval"><i class="fas fa-stamp w-6"></i> 任務回報審核</div>
+                    <div class="sidebar-link" onclick="nav('items')" data-tab="items"><i class="fas fa-box w-6"></i> 道具與商店</div>
+                    <div class="sidebar-link" onclick="nav('crafting')" data-tab="crafting"><i class="fas fa-hammer w-6"></i> 裝備合成</div>
+                    
+                    <div class="px-4 mt-6 mb-2 text-xs font-bold text-gray-600 uppercase">系統設定 (Config)</div>
+                    <div class="sidebar-link" onclick="nav('skills')" data-tab="skills"><i class="fas fa-magic w-6"></i> 技能數值平衡</div>
+                    <div class="sidebar-link" onclick="nav('titles')" data-tab="titles"><i class="fas fa-tag w-6"></i> 稱號條件</div>
+                    <div class="sidebar-link" onclick="nav('rewards')" data-tab="rewards"><i class="fas fa-gift w-6"></i> 特殊獎勵發放</div>
+                </div>
+            </aside>
+
+            <main class="flex-1 bg-[#111] overflow-y-auto p-8 relative" id="mainContent">
+                </main>
+        </div>
+    </div>
+
+    <div id="modalContainer" class="fixed inset-0 modal-overlay hidden z-[100] flex items-center justify-center p-4">
+        </div>
+
+    <script src="js/gamedata.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

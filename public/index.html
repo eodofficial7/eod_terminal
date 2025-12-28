@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2055 荒漠終焉_終端機 v6.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+
+    <link rel="stylesheet" href="css/game.css">
+</head>
+<body class="min-h-screen flex flex-col">
+    <div class="scanlines"></div>
+
+    <header class="border-b border-gray-800 p-2 md:p-4 flex flex-col md:flex-row justify-between items-center bg-black z-50 sticky top-0 gap-2">
+        <div class="flex items-center gap-3 self-start md:self-center">
+            <i class="fas fa-biohazard text-orange-500 text-2xl"></i>
+            <h1 class="text-xl font-bold tracking-widest text-white">2055 <span class="text-orange-500">EOD_Terminal</span></h1>
+        </div>
+        
+        <div id="userInfoDisplay" class="hidden text-xs md:text-sm flex gap-3 items-center bg-gray-900 border border-gray-700 rounded-full px-4 py-1 self-end md:self-center">
+            <img id="headerAvatar" src="" class="w-8 h-8 rounded-full border border-gray-500 object-cover">
+            <div class="flex flex-col leading-tight mr-2">
+                <span id="headerName" class="font-bold text-white"></span>
+                <span id="headerTitle" class="text-[10px] text-gray-400"></span>
+            </div>
+            <div class="hidden md:flex gap-2 border-l border-gray-600 pl-3">
+                <span id="headerFaction" class="px-1 rounded border text-[10px]"></span>
+                <span id="headerRace" class="text-gray-400"></span>
+            </div>
+            <div class="flex gap-3 ml-2">
+                <span class="text-yellow-400"><i class="fas fa-coins"></i> <span id="headerMoney">0</span></span>
+                <span class="text-blue-400"><i class="fas fa-medal"></i> <span id="headerHonor">0</span></span>
+            </div>
+            <button onclick="logout()" class="text-red-500 hover:text-red-400 ml-2"><i class="fas fa-power-off"></i></button>
+        </div>
+    </header>
+
+    <main class="flex-grow p-2 md:p-6 container mx-auto max-w-6xl z-10 relative">
+        
+        <section id="loginSection" class="w-full max-w-md mx-auto mt-10 panel-box p-8 rounded-lg">
+            <h2 class="text-2xl mb-6 text-center glitch-text font-bold">身分驗證程序</h2>
+            <div class="flex gap-2 mb-4 justify-center">
+                <button onclick="toggleAuthMode('login')" id="btnLoginTab" class="w-1/2 py-2 border-b-2 border-orange-500 text-orange-500">登入</button>
+                <button onclick="toggleAuthMode('register')" id="btnRegTab" class="w-1/2 py-2 border-b-2 border-gray-700 text-gray-500 hover:text-gray-300">註冊</button>
+            </div>
+
+            <form id="loginForm" class="flex flex-col gap-4">
+                <input type="text" id="loginName" placeholder="角色代號 (ID)" class="p-3 rounded" required>
+                <input type="password" id="loginPass" placeholder="自定義密碼" class="p-3 rounded" required>
+                <button type="submit" class="btn-tech py-3 font-bold mt-2">連線至外部伺服器</button>
+                <div class="text-[10px] text-gray-500 text-center">測試帳號: tester / 1234 (Anonymous)</div>
+            </form>
+
+            <form id="registerForm" class="flex flex-col gap-4 hidden">
+                <p class="text-xs text-orange-400 text-center">本企劃以 Plurk 創作為核心</p>
+                <input type="text" id="regName" placeholder="設定 ID" class="p-3 rounded" required>
+                <input type="password" id="regPass" placeholder="設定密碼" class="p-3 rounded" required>
+                <div class="grid grid-cols-2 gap-4">
+                    <select id="regRace" class="w-full p-3 rounded">
+                        <option value="human">純人類</option>
+                        <option value="esper">超能者</option>
+                        <option value="corrupted">侵蝕者</option>
+                    </select>
+                    <select id="regFaction" class="w-full p-3 rounded"><option value="anonymous">流浪者 (Anonymous)</option><option value="night_heron">夜鷺</option><option value="association">協會</option></select>
+                </div>
+                <input type="url" id="regPlurk" placeholder="Plurk 網址" class="w-full p-3 rounded" required>
+                <input type="url" id="regAvatarUrl" placeholder="大頭貼 (Plurk圖床)" class="w-full p-3 rounded" required>
+                <button type="submit" class="btn-tech py-3 font-bold mt-2">建立檔案</button>
+            </form>
+        </section>
+
+        <div id="gameInterface" class="hidden">
+            <nav class="flex flex-nowrap overflow-x-auto gap-1 mb-6 text-xs md:text-sm sticky top-16 bg-black z-40 py-2 scrollbar-hide border-b border-gray-800">
+                <button onclick="switchTab('dashboard')" class="nav-tab tab-active py-2 px-3 flex-1 min-w-[80px]" data-target="dashboard">個人檔案</button>
+                <button onclick="switchTab('war-room')" class="nav-tab py-2 px-3 flex-1 min-w-[80px]" data-target="war-room">戰情室</button>
+                <button onclick="switchTab('roster')" class="nav-tab py-2 px-3 flex-1 min-w-[80px]" data-target="roster">角色名冊</button>
+                <button onclick="switchTab('missions')" class="nav-tab py-2 px-3 flex-1 min-w-[80px]" data-target="missions">任務中心</button>
+                <button onclick="switchTab('shop')" class="nav-tab py-2 px-3 flex-1 min-w-[80px]" data-target="shop">補給商店</button>
+                <button onclick="switchTab('crafting')" class="nav-tab py-2 px-3 flex-1 min-w-[80px]" data-target="crafting">裝備合成</button>
+                <button onclick="switchTab('battle')" class="nav-tab py-2 px-3 flex-1 min-w-[80px] text-red-500 font-bold" data-target="battle">共鬥戰</button>
+            </nav>
+
+            <div id="tab-dashboard" class="tab-content grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="panel-box p-6 rounded relative overflow-hidden flex flex-col gap-4">
+                    <div class="absolute top-2 right-2 text-xs border border-gray-600 px-2 py-1 rounded" id="dashFactionLabel">陣營</div>
+                    <div class="flex items-center gap-4">
+                        <img id="dashAvatar" src="" class="w-20 h-20 rounded border-2 border-gray-600 object-cover bg-black">
+                        <div>
+                            <h3 id="dashName" class="text-2xl font-bold text-white">PLAYER</h3>
+                            <p id="dashRace" class="text-sm text-gray-400">RACE</p>
+                            <a id="dashPlurk" href="#" target="_blank" class="text-xs text-orange-400 hover:underline mt-1 block"><i class="fas fa-external-link-alt"></i> Plurk</a>
+                        </div>
+                    </div>
+                    <div class="bg-gray-900 p-2 rounded flex items-center justify-between">
+                        <span class="text-xs text-gray-400">當前稱號:</span>
+                        <select id="titleSelector" class="bg-black border border-gray-700 text-xs p-1 rounded w-40 text-orange-400" onchange="changeTitle()"></select>
+                    </div>
+                    <div class="space-y-2 text-sm font-mono flex-grow">
+                        <div class="flex justify-between border-b border-gray-800 pb-1"><span>HP</span> <span id="dashHP" class="text-green-400"></span></div>
+                        <div class="flex justify-between border-b border-gray-800 pb-1"><span>ATK</span> <span id="dashATK" class="text-red-400"></span></div>
+                        <div class="flex justify-between border-b border-gray-800 pb-1"><span>DEF</span> <span id="dashDEF" class="text-blue-400"></span></div>
+                        <div class="flex justify-between border-b border-gray-800 pb-1"><span>Honor (榮譽)</span> <span id="dashHonor" class="text-yellow-400"></span></div>
+                    </div>
+                    <div class="border-t border-gray-700 pt-3 mt-2">
+                        <h4 class="text-xs text-gray-500 mb-2 font-bold uppercase"><i class="fas fa-history"></i> 系統歷程 (System Logs)</h4>
+                        <div id="personalLogContainer" class="h-40 overflow-y-auto bg-black border border-gray-800 p-2 rounded space-y-1"></div>
+                    </div>
+                </div>
+                <div class="panel-box p-6 rounded">
+                    <h3 class="text-lg font-bold mb-4 text-gray-300">背包清單</h3>
+                    <div class="mb-4">
+                        <h4 class="text-xs text-orange-500 border-b border-gray-700 mb-2 pb-1">裝備 (Equipment)</h4>
+                        <div id="inventoryEquipList" class="grid grid-cols-4 gap-2 text-xs"></div>
+                    </div>
+                    <div>
+                        <h4 class="text-xs text-blue-500 border-b border-gray-700 mb-2 pb-1">道具 (Items)</h4>
+                        <div id="inventoryItemList" class="grid grid-cols-4 gap-2 text-xs"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-war-room" class="tab-content hidden">
+                 <div class="panel-box p-6 rounded mb-6 max-w-3xl mx-auto">
+                    <div class="flex justify-between items-end mb-4 border-b border-gray-700 pb-2">
+                        <h3 class="text-xl font-bold text-gray-300">戰區態勢 (War Room)</h3>
+                        <span class="text-xs text-green-500 animate-pulse">● 積分加權機制運作中</span>
+                    </div>
+                    <div class="flex justify-between text-sm font-mono text-gray-400 mb-4 px-2">
+                        <div class="text-left">
+                            <span class="text-red-500 text-lg font-bold block mb-1">夜鷺 (Night Heron)</span>
+                            <div class="text-xs">
+                                <div>活躍人數: <span id="warHeronActive" class="text-white">--</span></div>
+                                <div>陣營加權: <span id="warHeronMulti" class="text-red-400 font-bold">x--</span></div>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-blue-500 text-lg font-bold block mb-1">協會 (Association)</span>
+                            <div class="text-xs">
+                                <div>活躍人數: <span id="warAssocActive" class="text-white">--</span></div>
+                                <div>陣營加權: <span id="warAssocMulti" class="text-blue-400 font-bold">x--</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="war-progress-container relative h-8 border-2 border-gray-600">
+                        <div id="warBarHeron" class="war-bar-heron text-sm" style="width: 50%">0</div>
+                        <div class="war-divider bg-white w-1 shadow-[0_0_10px_#fff] z-10"></div>
+                        <div id="warBarAssoc" class="war-bar-assoc text-sm" style="width: 50%">0</div>
+                    </div>
+                    <div class="mt-4 text-xs text-center text-gray-600 bg-black p-2 rounded border border-gray-800">
+                        公式：加權分數 = 基礎分數 * (總活躍人數 / 本陣營活躍人數)<br>
+                        說明：人數較少的陣營將獲得較高的積分加權，以平衡戰局。
+                    </div>
+                    <div class="mt-6">
+                        <h4 class="text-sm text-gray-500 mb-2 font-bold">過往賽季紀錄</h4>
+                        <div id="warHistoryList" class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-roster" class="tab-content hidden">
+                <div class="flex justify-between items-center mb-4 border-b border-gray-800 pb-2">
+                     <div class="flex gap-2">
+                        <button onclick="filterRoster('all')" class="bg-gray-800 px-3 py-1 text-xs rounded hover:text-white">全部</button>
+                        <button onclick="filterRoster('night_heron')" class="bg-red-900/30 text-red-500 px-3 py-1 text-xs rounded hover:bg-red-900/50">夜鷺</button>
+                        <button onclick="filterRoster('association')" class="bg-blue-900/30 text-blue-400 px-3 py-1 text-xs rounded hover:bg-blue-900/50">協會</button>
+                        <button onclick="filterRoster('anonymous')" class="bg-yellow-900/30 text-yellow-400 px-3 py-1 text-xs rounded hover:bg-yellow-900/50">流浪者</button>
+                    </div>
+                    <div class="text-[10px] text-gray-500 font-mono text-right">
+                        榜單快照時間: <span id="rosterUpdateTime">2055-00-00 00:00</span><br>
+                        <span class="text-xs text-gray-600">排名每日 00:00 更新</span>
+                    </div>
+                </div>
+                <div id="rosterGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+            </div>
+
+            <div id="tab-missions" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="panel-box p-6 rounded border-l-4 border-orange-500 h-fit">
+                        <h3 class="text-lg font-bold mb-4 text-white"><i class="fas fa-file-signature text-orange-500"></i> 任務回報終端</h3>
+                        <form id="missionReportForm" class="grid grid-cols-1 gap-4">
+                            <div>
+                                <label class="text-xs text-gray-500 block mb-1">1. 任務類型 (Mission Category)</label>
+                                <select id="reportCategory" class="w-full p-2 text-xs bg-gray-900 border border-gray-700 focus:border-orange-500" onchange="updateMissionList()">
+                                    <option value="" disabled selected>-- 請選擇類型 --</option>
+                                    <option value="main_normal">主線 - 一般圖文創作</option>
+                                    <option value="main_premium">主線 - 精緻圖文創作</option>
+                                    <option value="side_normal">支線 - 一般圖文創作</option>
+                                    <option value="side_premium">支線 - 精緻圖文創作</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-500 block mb-1">2. 任務名稱 (Mission Name)</label>
+                                <select id="reportTarget" class="w-full p-2 text-xs bg-gray-900 border border-gray-700 focus:border-orange-500" disabled onchange="updateMissionPreview()">
+                                    <option value="">請先選擇類型</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-500 block mb-1">3. 任務標題 (Mission Title) <span class="text-gray-600 text-[10px]">(可選填)</span></label>
+                                <input type="text" id="reportCustomTitle" placeholder="例如: [夜鷺] 深入敵後作戰..." class="w-full p-2 text-xs bg-gray-900 border border-gray-700">
+                            </div>
+                            <div id="missionPreviewBox" class="bg-gray-900/50 p-3 rounded border border-gray-800 text-xs space-y-2 hidden">
+                                <div class="font-bold text-orange-400 border-b border-gray-700 pb-1 mb-1">任務簡報</div>
+                                <p id="missionDesc" class="text-gray-400 mb-2">...</p>
+                                <div class="grid grid-cols-2 gap-2 text-[10px] font-mono">
+                                    <div class="flex items-center gap-1"><i class="fas fa-coins text-yellow-500"></i> <span id="missionRewardMoney" class="text-white"></span></div>
+                                    <div class="flex items-center gap-1"><i class="fas fa-medal text-blue-500"></i> <span id="missionRewardHonor" class="text-white"></span></div>
+                                    <div class="col-span-2 flex items-center gap-1"><i class="fas fa-box text-green-500"></i> <span id="missionRewardItem" class="text-gray-300"></span></div>
+                                    <div class="col-span-2 flex items-center gap-1"><i class="fas fa-tag text-purple-500"></i> <span id="missionRewardTitle" class="text-gray-300"></span></div>
+                                </div>
+                            </div>
+                            <div id="wandererOptions" class="hidden p-3 bg-yellow-900/10 border border-yellow-900/30 rounded">
+                                <label class="text-xs text-yellow-500 block mb-2 font-bold">積分流向選擇 (Anonymous Point Allocation)</label>
+                                <div class="space-y-2">
+                                    <label class="flex items-center gap-2 text-xs cursor-pointer hover:text-red-400"><input type="radio" name="wandererPoint" value="night_heron" class="accent-red-500"> 支援夜鷺 (Night Heron)</label>
+                                    <label class="flex items-center gap-2 text-xs cursor-pointer hover:text-blue-400"><input type="radio" name="wandererPoint" value="association" class="accent-blue-500"> 支援協會 (Association)</label>
+                                    <label class="flex items-center gap-2 text-xs cursor-pointer hover:text-white"><input type="radio" name="wandererPoint" value="neutral" checked class="accent-gray-500"> 僅累積個人積分 (Neutral)</label>
+                                </div>
+                            </div>
+                            <div><label class="text-xs text-gray-500 block mb-1">創作連結 (Plurk URL)</label><input type="url" id="reportUrl" placeholder="https://www.plurk.com/p/..." class="w-full p-2 text-xs bg-gray-900 border border-gray-700" required></div>
+                            <button type="submit" class="btn-tech w-full py-2 font-bold text-sm">提交回報</button>
+                        </form>
+                    </div>
+                    <div class="panel-box p-4 rounded bg-gray-900/50">
+                        <div class="flex justify-between items-center mb-2 border-b border-gray-700 pb-2">
+                            <h3 class="text-sm font-bold text-green-500"><i class="fas fa-list"></i> 任務列表 (Mission List)</h3>
+                            <span class="text-[10px] text-gray-500 animate-pulse">● LIVE</span>
+                        </div>
+                        <div id="missionFeed" class="space-y-2 h-[400px] overflow-y-auto pr-2 text-xs font-mono"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-shop" class="tab-content hidden">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl text-orange-500 font-bold">陣營補給</h3><span class="text-yellow-400 text-sm">$<span id="shopMoneyDisplay">0</span></span></div>
+                <div id="shopGrid" class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+            </div>
+
+            <div id="tab-crafting" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="panel-box p-6 rounded text-center">
+                        <h3 class="text-xl mb-6">裝備合成台</h3>
+                        <div class="flex justify-center items-center gap-4 mb-8">
+                            <div id="craftSlot1" onclick="selectCraftItem(1)" class="w-24 h-24 border-2 border-dashed border-gray-600 rounded flex items-center justify-center cursor-pointer hover:border-orange-500 relative overflow-hidden bg-black"><span class="text-4xl text-gray-600">+</span></div>
+                            <i class="fas fa-arrow-right text-gray-500"></i>
+                            <div id="craftSlot2" onclick="selectCraftItem(2)" class="w-24 h-24 border-2 border-dashed border-gray-600 rounded flex items-center justify-center cursor-pointer hover:border-orange-500 relative overflow-hidden bg-black"><span class="text-4xl text-gray-600">+</span></div>
+                        </div>
+                        <button onclick="performCraft()" class="btn-tech px-8 py-2 w-full max-w-xs mx-auto">合成</button>
+                        <div id="craftSelector" class="hidden mt-4 text-left border-t border-gray-700 pt-4"><div id="craftInventoryList" class="grid grid-cols-4 gap-2"></div></div>
+                    </div>
+                    <div class="panel-box p-6 rounded">
+                        <h3 class="text-lg font-bold mb-4 text-blue-400">合成配方表 (Recipes)</h3>
+                        <div id="recipeList" class="space-y-2 text-xs h-[400px] overflow-y-auto"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-battle" class="tab-content hidden">
+                <div class="text-center mb-4">
+                    <h2 class="text-2xl font-bold text-orange-500" id="battleNameDisplay">讀取戰況...</h2>
+                    <div id="battleTimerDisplay" class="text-sm font-mono mt-1 text-gray-400">00:00:00</div>
+                </div>
+
+                <div id="battlefield" class="">
+                    <div class="flex border-b border-gray-800 mb-4">
+                        <div id="tabBattleHeron" class="battle-tab w-1/2 text-center" onclick="switchBattleTab('night_heron')">夜鷺戰線 (Night Heron)</div>
+                        <div id="tabBattleAssoc" class="battle-tab w-1/2 text-center" onclick="switchBattleTab('association')">協會戰線 (Association)</div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+                        <div class="lg:col-span-1 flex flex-col gap-4">
+                            <div class="panel-box p-3 rounded" id="battleTotalHPPanel">
+                                <h4 class="text-xs font-bold text-red-500 mb-2">戰線總血量 (Total Threat)</h4>
+                                <div class="w-full bg-gray-800 rounded h-4 overflow-hidden relative border border-gray-600">
+                                    <div id="battleTotalHPBar" class="h-full bg-red-700 transition-all duration-500" style="width: 100%"></div>
+                                    <div id="battleTotalHPText" class="absolute inset-0 flex items-center justify-center text-[10px] text-white font-mono shadow-black drop-shadow-md">Loading...</div>
+                                </div>
+                            </div>
+
+                            <div class="panel-box p-3 rounded h-fit">
+                                <h4 class="text-xs font-bold text-yellow-500 mb-2"><i class="fas fa-trophy"></i> 戰場 MVP (Top Damage)</h4>
+                                <div id="battleMVPList" class="space-y-2 text-xs"></div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-2 flex flex-col gap-4">
+                            <div id="beastContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                            
+                            <div id="anonymousEngagePanel" class="hidden text-center p-6 text-gray-500 bg-black/80 border border-yellow-600 rounded mt-4">
+                                <h4 class="text-yellow-500 font-bold mb-2">介入戰局 (Intervention)</h4>
+                                <p class="text-xs mb-4">身為流浪者，你可以選擇一方勢力進行支援。一旦選擇，本次作戰期間無法更換。</p>
+                                <div class="flex gap-4 justify-center">
+                                    <button onclick="anonymousJoinSide('night_heron')" class="bg-red-900 border border-red-500 px-4 py-2 text-white hover:bg-red-800 rounded text-xs">支援夜鷺</button>
+                                    <button onclick="anonymousJoinSide('association')" class="bg-blue-900 border border-blue-500 px-4 py-2 text-white hover:bg-blue-800 rounded text-xs">支援協會</button>
+                                </div>
+                            </div>
+
+                            <div id="battleOverlayMessage" class="hidden text-center p-10 text-gray-500 bg-black/50 border border-gray-800 rounded mt-4"><i class="fas fa-lock text-2xl mb-2"></i><br>非所屬陣營戰線，無法進行干涉。</div>
+
+                            <div class="panel-box p-3 rounded flex-grow flex flex-col min-h-[12rem]">
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold border-b border-gray-700 pb-1">戰鬥歷程 (Battle Log)</h4>
+                                <div class="flex-grow bg-black border border-gray-700 p-2 overflow-y-auto text-xs font-mono" id="battleLog"></div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-1 flex flex-col gap-4">
+                            <div class="panel-box p-3 rounded mb-2">
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold text-center">基礎數值 (Base Stats)</h4>
+                                <div class="grid grid-cols-3 gap-1 text-center text-xs font-mono" id="battleBaseStats"></div>
+                            </div>
+
+                            <div class="panel-box p-3 rounded">
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold">戰術裝備 (Active Equipment)</h4>
+                                <div class="grid grid-cols-2 gap-2 mb-2" id="battleEquipmentDisplay"></div>
+                                <div id="equipSelector" class="hidden bg-black border border-gray-700 p-2 text-xs absolute left-0 right-0 z-50">
+                                    <div class="flex justify-between mb-1 border-b border-gray-800 pb-1"><span>選擇裝備</span><button onclick="closeEquipSelector()" class="text-red-500"><i class="fas fa-times"></i></button></div>
+                                    <div id="equipList" class="grid grid-cols-3 gap-1"></div>
+                                </div>
+                            </div>
+
+                             <div class="panel-box p-3 rounded">
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold">戰術道具 (Consumables)</h4>
+                                <div class="grid grid-cols-2 gap-2" id="battleConsumablesDisplay"></div>
+                            </div>
+
+                            <div class="panel-box p-4 rounded relative">
+                                <div id="battleControlsBlocker" class="absolute inset-0 bg-black/80 z-20 flex items-center justify-center text-xs text-gray-500 hidden">請先選擇介入陣營</div>
+                                <h4 class="text-yellow-500 font-bold mb-2 text-sm">技能 (Skills)</h4>
+                                <div id="battleSkillButtons" class="grid grid-cols-2 gap-2 mb-4"></div>
+                                <button id="btnAttack" onclick="performAttack()" class="w-full h-16 bg-red-900 border-2 border-red-500 text-white font-bold text-lg relative overflow-hidden active:scale-95 transition-transform rounded flex flex-col items-center justify-center">
+                                    <span class="z-10 relative">攻擊目標 (Attack)</span>
+                                    <span class="text-[10px] text-red-300 font-mono mt-1">冷卻: 20s (1回合)</span>
+                                </button>
+                                <div class="cooldown-bar-container rounded"><div id="cooldownBar" class="cooldown-bar-fill"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="charModal" class="fixed inset-0 modal-overlay hidden z-[100] flex items-center justify-center p-4">
+            <div class="panel-box bg-black max-w-lg w-full rounded-lg border border-orange-500 shadow-2xl relative flex flex-col max-h-[90vh]">
+                <button onclick="closeCharModal()" class="absolute top-2 right-2 text-gray-500 hover:text-white"><i class="fas fa-times text-xl"></i></button>
+                <div class="p-6 overflow-y-auto">
+                    <div class="flex gap-4 mb-6">
+                        <img id="modalAvatar" src="" class="w-24 h-24 rounded border-2 border-gray-600 object-cover bg-gray-900">
+                        <div>
+                            <h3 id="modalName" class="text-2xl font-bold text-white mb-1">NAME</h3>
+                            <div class="mb-2"><span id="modalTitle" class="text-xs text-orange-400 border border-orange-900 px-2 py-0.5 rounded bg-black"></span></div>
+                            <span id="modalFaction" class="text-xs border px-2 py-0.5 rounded"></span>
+                            <a id="modalPlurk" href="#" target="_blank" class="text-xs text-blue-400 ml-2 hover:underline">Plurk</a>
+                        </div>
+                    </div>
+                    <h4 class="border-b border-gray-700 pb-2 mb-2 text-orange-500 font-bold">履歷</h4>
+                    <div id="modalMissionLog" class="text-xs font-mono space-y-2 max-h-40 overflow-y-auto pr-2"></div>
+                    <div class="mt-4 pt-4 border-t border-gray-800 text-center">
+                         <img id="modalCard" src="" class="w-full max-h-60 object-contain rounded border border-gray-800 hidden">
+                         <span id="noCardText" class="text-gray-600 text-xs italic">無角色卡資料</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/gamedata.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
