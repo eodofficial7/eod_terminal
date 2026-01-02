@@ -1,196 +1,721 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-28T16:04:12.160Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:12.161Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:12.166Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:12.167Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:12.167Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:12.167Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:12.169Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T06:48:40.820Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T06:48:40.823Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T06:48:52.308Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T06:48:54.455Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T06:48:54.481Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T06:48:54.497Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T06:48:56.623Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T06:48:56.625Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:35:59.209Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:35:59.212Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.164Z] Running auto auth
-[debug] [2025-12-28T10:36:08.165Z] Running auto auth
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:36:08.298Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.299Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:36:08.302Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.302Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:36:08.336Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.336Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:36:08.341Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.341Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:36:08.349Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.349Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:36:08.350Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:36:08.351Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:42:17.053Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:42:17.054Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:42:17.059Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:42:17.059Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:42:17.066Z] No OAuth tokens found
-[debug] [2025-12-28T10:42:17.070Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
-[debug] [2025-12-28T10:42:17.618Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
-[debug] [2025-12-28T10:42:17.618Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:43:28.703Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:43:28.705Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:43:28.711Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:43:28.711Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[info] 
-=== Firestore Setup Actuation
-[info] ✔  Wrote firestore.rules 
-[info] ✔  Wrote firestore.indexes.json 
-[info] ✔  Wrote configuration info to firebase.json 
-[info] ✔  Wrote project information to .firebaserc 
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:45:56.247Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:45:56.247Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:12.204Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:12.205Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:12.205Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:12.205Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:12.205Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:12.205Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:12.206Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-28T16:04:13.198Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-28T16:04:13.198Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-28T16:04:13.207Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.208Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.210Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.210Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.210Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.211Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.211Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.211Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.226Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.226Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.226Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.226Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.226Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.227Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.227Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.227Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.227Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-28T16:04:13.227Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.229Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-28T16:04:13.229Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.230Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-28T16:04:13.231Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.232Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-28T16:04:13.232Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.263Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-28T16:04:13.263Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-28T16:04:13.264Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.265Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.265Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.265Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.265Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.265Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.265Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.265Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.271Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.271Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.272Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.272Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.272Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.272Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:13.272Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:13.272Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:13.273Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-28T16:04:13.273Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.275Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-28T16:04:13.275Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.276Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-28T16:04:13.276Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:13.278Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-28T16:04:13.278Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-28T16:04:14.253Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-28T16:04:14.253Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-28T16:04:14.277Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-28T16:04:14.277Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-28T16:04:14.285Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-28T16:04:14.288Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-28T16:04:14.288Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-28T16:04:14.288Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-28T16:04:14.294Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-28T16:04:14.294Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:02.103Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:02.104Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:14.297Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:14.297Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:14.298Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:14.301Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:14.301Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:14.301Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:14.301Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-28T16:04:14.304Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-28T16:04:14.305Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-28T16:04:14.324Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-28T16:04:14.324Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-28T16:04:14.345Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-28T16:04:14.345Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-28T16:04:15.353Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-28T16:04:15.354Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-28T16:04:15.358Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:15.358Z] > authorizing via signed-in user (eodofficial7@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:02.107Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:02.107Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:02.110Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:02.111Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudresourcemanager.googleapis.com [none]
-[debug] [2025-12-28T10:46:02.111Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudresourcemanager.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
-[debug] [2025-12-28T10:46:03.171Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudresourcemanager.googleapis.com 200
-[debug] [2025-12-28T10:46:03.172Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudresourcemanager.googleapis.com [omitted]
-[debug] [2025-12-28T10:46:03.185Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:03.185Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/eodcc-c5e26 [none]
-[debug] [2025-12-28T10:46:03.984Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/eodcc-c5e26 200
-[debug] [2025-12-28T10:46:03.984Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/eodcc-c5e26 {"projectNumber":"173948086492","projectId":"eodcc-c5e26","lifecycleState":"ACTIVE","name":"EODCC","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-12-27T10:03:19.053971Z"}
-[info] Updating Studio Workspace active project to match Firebase CLI 'eodcc-c5e26'
-[error] Failed to update Firebase Project for Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[info] Now using project eodcc-c5e26
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-28T16:04:15.379Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:15.379Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:15.380Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:15.380Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:15.381Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:15.381Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:15.381Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:07.506Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:07.506Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:07.509Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:07.512Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
-[debug] [2025-12-28T10:46:08.539Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
-[debug] [2025-12-28T10:46:08.544Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-28T16:04:15.387Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:15.388Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:15.388Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:15.388Z] No OAuth tokens found
+[debug] [2025-12-28T16:04:15.388Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:15.388Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:15.388Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-28T16:04:16.320Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-28T16:04:16.321Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-28T16:04:16.326Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:16.326Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-28T16:04:16.430Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-28T16:04:16.430Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-28T16:04:16.431Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-28T16:04:16.431Z] > authorizing via signed-in user (eodofficial7@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:08.555Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:08.555Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:08.557Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:08.558Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
-[debug] [2025-12-28T10:46:08.911Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
-[debug] [2025-12-28T10:46:08.912Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
-[debug] [2025-12-28T10:46:08.917Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:08.917Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps pageSize=100
-[debug] [2025-12-28T10:46:09.261Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps 200
-[debug] [2025-12-28T10:46:09.262Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps {}
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:15.004Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:15.005Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:15.009Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:15.010Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
-[debug] [2025-12-28T10:46:15.998Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
-[debug] [2025-12-28T10:46:15.998Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T08:26:41.338Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:41.340Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:47.394Z] Running auto auth
+[debug] [2025-12-29T08:26:47.395Z] Running auto auth
+[debug] [2025-12-29T08:26:47.443Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:47.446Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:26:47.561Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:47.562Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:26:47.872Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:26:47.873Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T08:26:47.886Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:47.886Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:47.933Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:47.937Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:47.937Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-29T08:26:47.938Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:47.945Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-29T08:26:47.946Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:47.950Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-29T08:26:47.950Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:47.953Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-29T08:26:47.954Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:48.024Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:26:48.024Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T08:26:48.026Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:48.026Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:48.065Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:48.066Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:48.069Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-29T08:26:48.069Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:48.074Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-29T08:26:48.074Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:48.079Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-29T08:26:48.079Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:48.082Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-29T08:26:48.083Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:26:48.988Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-29T08:26:48.988Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-29T08:26:49.078Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-29T08:26:49.078Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-29T08:26:49.097Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-29T08:26:49.098Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-29T08:26:49.116Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-29T08:26:49.116Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-29T08:26:49.122Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-29T08:26:49.122Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-29T08:26:49.156Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-29T08:26:49.156Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-29T08:26:49.185Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-29T08:26:49.185Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-29T08:26:49.197Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-29T08:26:49.197Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:16.003Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:16.005Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:16.006Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:16.006Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
-[debug] [2025-12-28T10:46:17.038Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
-[debug] [2025-12-28T10:46:17.038Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
-[debug] [2025-12-28T10:46:17.040Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:17.040Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps [none]
-[debug] [2025-12-28T10:46:17.040Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps {"displayName":"eod_terminal"}
-[debug] [2025-12-28T10:46:18.736Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps 200
-[debug] [2025-12-28T10:46:18.738Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps {"name":"operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw"}
-[debug] [2025-12-28T10:46:18.747Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:18.748Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw [none]
-[debug] [2025-12-28T10:46:19.080Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw 200
-[debug] [2025-12-28T10:46:19.081Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw {"name":"operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw"}
-[debug] [2025-12-28T10:46:19.582Z] [Create Web app Poller] Retrying task index 0
-[debug] [2025-12-28T10:46:19.587Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:19.589Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw [none]
-[debug] [2025-12-28T10:46:19.934Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw 200
-[debug] [2025-12-28T10:46:19.935Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw {"name":"operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw"}
-[debug] [2025-12-28T10:46:20.935Z] [Create Web app Poller] Retrying task index 0
-[debug] [2025-12-28T10:46:20.937Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:20.939Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw [none]
-[debug] [2025-12-28T10:46:21.339Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw 200
-[debug] [2025-12-28T10:46:21.342Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw {"name":"operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw"}
-[debug] [2025-12-28T10:46:23.342Z] [Create Web app Poller] Retrying task index 0
-[debug] [2025-12-28T10:46:23.343Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:23.343Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw [none]
-[debug] [2025-12-28T10:46:23.739Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw 200
-[debug] [2025-12-28T10:46:23.739Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw {"name":"operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw"}
-[debug] [2025-12-28T10:46:27.742Z] [Create Web app Poller] Retrying task index 0
-[debug] [2025-12-28T10:46:27.743Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:27.743Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw [none]
-[debug] [2025-12-28T10:46:28.102Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw 200
-[debug] [2025-12-28T10:46:28.102Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw {"name":"operations/workflows/YzhiZmRmNjktZjA2Zi00ZWNhLThkYzgtZGEyODdmMWI5MGQw","done":true,"response":{"@type":"type.googleapis.com/google.firebase.service.v1beta1.WebApp","name":"projects/eodcc-c5e26/webApps/1:173948086492:web:cb902b4eab2df30a6e2c19","appId":"1:173948086492:web:cb902b4eab2df30a6e2c19","displayName":"eod_terminal","projectId":"eodcc-c5e26","webId":"ZWI0Y2NjMmItZDQ0NC00Y2RjLWE1MTMtNTU2ODYzNzBkM2Ji","apiKeyId":"161649d9-78f0-4e91-8714-00c1a87475f5","state":"ACTIVE","expireTime":"1970-01-01T00:00:00Z","etag":"1_1607115c-d78b-4ef1-8d30-5bfc85806f33"}}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:26:49.208Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:49.208Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:26:49.209Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:49.209Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:26:50.413Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:26:50.413Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:26:50.416Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:50.419Z] > authorizing via signed-in user (eodofficial7@gmail.com)
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:32.231Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:32.235Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:32.236Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:32.237Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
-[debug] [2025-12-28T10:46:32.604Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
-[debug] [2025-12-28T10:46:32.607Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:26:50.448Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:50.449Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:26:50.449Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:50.449Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
-[debug] [2025-12-28T10:46:32.616Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
-[debug] [2025-12-28T10:46:32.616Z] > authorizing via signed-in user (eodofficial7@gmail.com)
-[debug] [2025-12-28T10:46:32.616Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:32.617Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
-[debug] [2025-12-28T10:46:33.106Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
-[debug] [2025-12-28T10:46:33.111Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
-[debug] [2025-12-28T10:46:33.119Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:33.119Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps pageSize=100
-[debug] [2025-12-28T10:46:33.373Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps 200
-[debug] [2025-12-28T10:46:33.373Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/eodcc-c5e26/webApps {"apps":[{"name":"projects/eodcc-c5e26/webApps/1:173948086492:web:cb902b4eab2df30a6e2c19","appId":"1:173948086492:web:cb902b4eab2df30a6e2c19","displayName":"eod_terminal","projectId":"eodcc-c5e26","webId":"ZWI0Y2NjMmItZDQ0NC00Y2RjLWE1MTMtNTU2ODYzNzBkM2Ji","apiKeyId":"161649d9-78f0-4e91-8714-00c1a87475f5","state":"ACTIVE","expireTime":"1970-01-01T00:00:00Z","etag":"1_1607115c-d78b-4ef1-8d30-5bfc85806f33"}]}
-[debug] [2025-12-28T10:46:33.374Z] No OAuth tokens found
-[debug] [2025-12-28T10:46:33.379Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:173948086492:web:cb902b4eab2df30a6e2c19/config [none]
-[debug] [2025-12-28T10:46:33.933Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:173948086492:web:cb902b4eab2df30a6e2c19/config 200
-[debug] [2025-12-28T10:46:33.933Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/-/webApps/1:173948086492:web:cb902b4eab2df30a6e2c19/config {"projectId":"eodcc-c5e26","appId":"1:173948086492:web:cb902b4eab2df30a6e2c19","storageBucket":"eodcc-c5e26.firebasestorage.app","apiKey":"AIzaSyDLtCaHQLy-6FrNRCM7gWAU80e5ytRTD04","authDomain":"eodcc-c5e26.firebaseapp.com","messagingSenderId":"173948086492","measurementId":"G-EGXH80Z4VD","projectNumber":"173948086492","version":"2"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:26:50.459Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:50.459Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:26:50.459Z] No OAuth tokens found
+[debug] [2025-12-29T08:26:50.460Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:26:50.659Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:26:50.663Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:26:50.666Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:50.668Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:26:51.513Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:26:51.513Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:26:51.520Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:26:51.520Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:01.555Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:01.556Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:01.558Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:01.559Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:01.560Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:01.560Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:01.560Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:01.561Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:01.561Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:01.561Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:01.562Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:01.562Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:01.563Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:51:01.620Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:51:02.680Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:51:02.681Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T08:51:02.697Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.698Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.698Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.698Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.699Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.699Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.700Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.700Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.723Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.723Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.723Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.723Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.724Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.724Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.724Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.725Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.725Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-29T08:51:02.725Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.729Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-29T08:51:02.729Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.733Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-29T08:51:02.733Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.735Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-29T08:51:02.735Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.784Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:51:02.785Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T08:51:02.786Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.789Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.789Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.790Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.790Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.792Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.793Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.793Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.808Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.809Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.809Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.809Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.809Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.810Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:02.810Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:02.810Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:02.811Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-29T08:51:02.811Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.814Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-29T08:51:02.814Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.817Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-29T08:51:02.817Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:02.821Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-29T08:51:02.821Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T08:51:03.736Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-29T08:51:03.736Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-29T08:51:03.778Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-29T08:51:03.778Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-29T08:51:03.795Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-29T08:51:03.795Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-29T08:51:03.826Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-29T08:51:03.826Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-29T08:51:03.835Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-29T08:51:03.836Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-29T08:51:03.851Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-29T08:51:03.851Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-29T08:51:03.855Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-29T08:51:03.856Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-29T08:51:03.884Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-29T08:51:03.885Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:03.897Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:03.897Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:03.898Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:03.898Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:03.898Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:03.898Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:03.898Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:51:04.876Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:51:04.877Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:04.883Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:04.883Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:04.911Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:04.912Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:04.912Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:04.912Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:04.912Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:04.912Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:04.913Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:04.924Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:04.925Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:04.926Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:04.927Z] No OAuth tokens found
+[debug] [2025-12-29T08:51:04.927Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:04.927Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:04.927Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T08:51:05.143Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:51:05.144Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:05.146Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:05.146Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T08:51:05.889Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T08:51:05.889Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T08:51:05.893Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T08:51:05.896Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:24.040Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.042Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.044Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.045Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.046Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.047Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.047Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.048Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.048Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.049Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.049Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.049Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.051Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T09:09:24.104Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T09:09:24.539Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T09:09:24.540Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T09:09:24.555Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.555Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.555Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.556Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.556Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.557Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.557Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.557Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.585Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.585Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.586Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.586Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.587Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.587Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:24.587Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:24.588Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:24.588Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-29T09:09:24.589Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:24.594Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-29T09:09:24.594Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:24.597Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-29T09:09:24.598Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:24.600Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-29T09:09:24.601Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:25.203Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T09:09:25.203Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2025-12-29T09:09:25.205Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.206Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.206Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:25.206Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:25.207Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.207Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.207Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:25.207Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:25.217Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.217Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.217Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:25.217Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:25.218Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.218Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:25.218Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:25.218Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:25.219Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-29T09:09:25.219Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:25.222Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-29T09:09:25.222Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:25.225Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-29T09:09:25.225Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:25.228Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2025-12-29T09:09:25.229Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2025-12-29T09:09:25.640Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-29T09:09:25.640Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-29T09:09:25.696Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-29T09:09:25.698Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2025-12-29T09:09:25.721Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-29T09:09:25.722Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-29T09:09:25.738Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-29T09:09:25.738Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-29T09:09:26.262Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-12-29T09:09:26.264Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-29T09:09:26.282Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2025-12-29T09:09:26.283Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-29T09:09:26.285Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-12-29T09:09:26.285Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-29T09:09:26.314Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2025-12-29T09:09:26.314Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:26.319Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:26.319Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:26.320Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:26.320Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:26.320Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:26.320Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:26.320Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T09:09:27.300Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T09:09:27.300Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:27.308Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:27.308Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:27.333Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:27.333Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:27.336Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:27.336Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:27.336Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:27.336Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:27.336Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:27.345Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:27.346Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:27.346Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:27.346Z] No OAuth tokens found
+[debug] [2025-12-29T09:09:27.346Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:27.347Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:27.347Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2025-12-29T09:09:27.541Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T09:09:27.541Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:27.544Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:27.544Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2025-12-29T09:09:28.300Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2025-12-29T09:09:28.301Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-12-29T09:09:28.309Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-12-29T09:09:28.310Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:43.607Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:43.611Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:50.624Z] Running auto auth
+[debug] [2026-01-02T14:09:50.626Z] Running auto auth
+[debug] [2026-01-02T14:09:50.679Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:50.696Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:09:50.848Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:50.855Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:09:51.144Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:09:51.145Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2026-01-02T14:09:51.171Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.173Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.221Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.224Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.225Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-02T14:09:51.225Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.231Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-01-02T14:09:51.231Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.234Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-02T14:09:51.235Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.238Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2026-01-02T14:09:51.238Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.338Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:09:51.340Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[debug] [2026-01-02T14:09:51.342Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.342Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.377Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.378Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:51.379Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-02T14:09:51.379Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.388Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-01-02T14:09:51.389Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.394Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-02T14:09:51.394Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:51.398Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [none]
+[debug] [2026-01-02T14:09:51.398Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com x-goog-quota-user=projects/eodcc-c5e26
+[debug] [2026-01-02T14:09:52.312Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2026-01-02T14:09:52.315Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2026-01-02T14:09:52.545Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-02T14:09:52.546Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-02T14:09:52.547Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2026-01-02T14:09:52.547Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-01-02T14:09:52.568Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-02T14:09:52.569Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-02T14:09:52.578Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-02T14:09:52.579Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebasedataconnect.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:52.597Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:52.597Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:09:52.597Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:52.598Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:09:52.608Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com 403
+[debug] [2026-01-02T14:09:52.608Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseio.com [omitted]
+[debug] [2026-01-02T14:09:52.619Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com 200
+[debug] [2026-01-02T14:09:52.620Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-01-02T14:09:52.623Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-02T14:09:52.623Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eodcc-c5e26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-02T14:09:52.968Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:09:52.969Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:52.981Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:52.981Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:53.025Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:53.029Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:09:53.029Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:53.030Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:53.042Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:53.042Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:09:53.042Z] No OAuth tokens found
+[debug] [2026-01-02T14:09:53.043Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:09:53.233Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:09:53.233Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:53.242Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:53.243Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:09:53.264Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:09:53.264Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:09:53.273Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:09:53.273Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:18.901Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:18.901Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:18.902Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:18.902Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:18.912Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:18.913Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:18.913Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:18.913Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:19.150Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:19.151Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.155Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.155Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.181Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.181Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.181Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:19.181Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.188Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.188Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.188Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:19.189Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:19.301Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:19.302Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.304Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.304Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.316Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.316Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.317Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.317Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.317Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:19.317Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:19.318Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:19.318Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:19.396Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:19.397Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.399Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.399Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.427Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:19.428Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.430Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.430Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.531Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:19.531Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.533Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.533Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.550Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:19.551Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.553Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.553Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.776Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.777Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.777Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:19.779Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:19.788Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:19.788Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:19.788Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:19.788Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:20.235Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:20.235Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.238Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.238Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.272Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.273Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.273Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:20.275Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.292Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.293Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.294Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:20.295Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:20.302Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:20.302Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.315Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.315Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.351Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.351Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.351Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.351Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.351Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:20.351Z] No OAuth tokens found
+[debug] [2026-01-02T14:51:20.352Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:20.352Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo [none]
+[debug] [2026-01-02T14:51:20.491Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:20.491Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.493Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.494Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.508Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:20.509Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.512Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.513Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.548Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:20.548Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.550Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.550Z] > authorizing via signed-in user (eodofficial7@gmail.com)
+[debug] [2026-01-02T14:51:20.569Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo 200
+[debug] [2026-01-02T14:51:20.570Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eodcc-c5e26/billingInfo {"name":"projects/eodcc-c5e26/billingInfo","projectId":"eodcc-c5e26","billingAccountName":"billingAccounts/0176AB-BABE09-3E8C71","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-01-02T14:51:20.572Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-01-02T14:51:20.572Z] > authorizing via signed-in user (eodofficial7@gmail.com)

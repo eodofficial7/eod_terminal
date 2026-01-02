@@ -8,6 +8,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
 
     <link rel="stylesheet" href="css/game.css">
@@ -51,7 +52,7 @@
             <form id="loginForm" class="flex flex-col gap-4">
                 <input type="text" id="loginName" placeholder="角色代號 (ID)" class="p-3 rounded" required>
                 <input type="password" id="loginPass" placeholder="自定義密碼" class="p-3 rounded" required>
-                <button type="submit" class="btn-tech py-3 font-bold mt-2">連線至外部伺服器</button>
+                <button type="submit" class="btn-tech py-3 font-bold mt-2">連線至伺服器</button>
                 <div class="text-[10px] text-gray-500 text-center">測試帳號: tester / 1234 (Anonymous)</div>
             </form>
 
@@ -65,10 +66,14 @@
                         <option value="esper">超能者</option>
                         <option value="corrupted">侵蝕者</option>
                     </select>
-                    <select id="regFaction" class="w-full p-3 rounded"><option value="anonymous">流浪者 (Anonymous)</option><option value="night_heron">夜鷺</option><option value="association">協會</option></select>
+                    <select id="regFaction" class="w-full p-3 rounded"><option value="anonymous">流浪者</option><option value="night_heron">夜鷺</option><option value="association">協會</option></select>
                 </div>
                 <input type="url" id="regPlurk" placeholder="Plurk 網址" class="w-full p-3 rounded" required>
-                <input type="url" id="regAvatarUrl" placeholder="大頭貼 (Plurk圖床)" class="w-full p-3 rounded" required>
+                <input type="url" id="regAvatarUrl" placeholder="大頭貼 (限 Plurk 圖床)" class="w-full p-3 rounded" required>
+                <div class="flex flex-col gap-1">
+                    <input type="url" id="regCharUrl" placeholder="角色卡連結 (限 Plurk 圖床)" class="w-full p-3 rounded" required>
+                    <p class="text-[10px] text-gray-500 px-1">* 連結開頭需為 https://images.plurk.com/</p>
+                </div>
                 <button type="submit" class="btn-tech py-3 font-bold mt-2">建立檔案</button>
             </form>
         </section>
@@ -293,12 +298,12 @@
                             </div>
 
                             <div class="panel-box p-3 rounded mb-2">
-                                <h4 class="text-xs text-gray-400 mb-2 font-bold text-center">基礎數值 (Base Stats)</h4>
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold text-center">基礎數值</h4>
                                 <div class="grid grid-cols-3 gap-1 text-center text-xs font-mono" id="battleBaseStats"></div>
                             </div>
 
                             <div class="panel-box p-3 rounded">
-                                <h4 class="text-xs text-gray-400 mb-2 font-bold">戰術裝備 (Active Equipment)</h4>
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold">裝備</h4>
                                 <div class="grid grid-cols-2 gap-2 mb-2" id="battleEquipmentDisplay"></div>
                                 <div id="equipSelector" class="hidden bg-black border border-gray-700 p-2 text-xs absolute left-0 right-0 z-50">
                                     <div class="flex justify-between mb-1 border-b border-gray-800 pb-1"><span>選擇裝備</span><button onclick="closeEquipSelector()" class="text-red-500"><i class="fas fa-times"></i></button></div>
@@ -311,7 +316,7 @@
                             <div id="beastContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
                             
                             <div id="anonymousEngagePanel" class="hidden text-center p-6 text-gray-500 bg-black/80 border border-yellow-600 rounded mt-4">
-                                <h4 class="text-yellow-500 font-bold mb-2">介入戰局 (Intervention)</h4>
+                                <h4 class="text-yellow-500 font-bold mb-2">介入戰局</h4>
                                 <p class="text-xs mb-4">身為流浪者，你可以選擇一方勢力進行支援。一旦選擇，本次作戰期間無法更換。</p>
                                 <div class="flex gap-4 justify-center">
                                     <button onclick="anonymousJoinSide('night_heron')" class="bg-red-900 border border-red-500 px-4 py-2 text-white hover:bg-red-800 rounded text-xs">支援夜鷺</button>
@@ -322,23 +327,23 @@
                             <div id="battleOverlayMessage" class="hidden text-center p-10 text-gray-500 bg-black/50 border border-gray-800 rounded mt-4"><i class="fas fa-lock text-2xl mb-2"></i><br>非所屬陣營戰線，無法進行干涉。</div>
 
                             <div class="panel-box p-3 rounded flex-grow flex flex-col min-h-[12rem]">
-                                <h4 class="text-xs text-gray-400 mb-2 font-bold border-b border-gray-700 pb-1">戰鬥歷程 (Battle Log)</h4>
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold border-b border-gray-700 pb-1">戰鬥歷程</h4>
                                 <div class="flex-grow bg-black border border-gray-700 p-2 overflow-y-auto text-xs font-mono" id="battleLog"></div>
                             </div>
                         </div>
 
                         <div class="lg:col-span-1 flex flex-col gap-4">
                              <div class="panel-box p-3 rounded">
-                                <h4 class="text-xs text-gray-400 mb-2 font-bold">戰術道具 (Consumables)</h4>
+                                <h4 class="text-xs text-gray-400 mb-2 font-bold">戰術道具</h4>
                                 <div class="grid grid-cols-2 gap-2" id="battleConsumablesDisplay"></div>
                             </div>
 
                             <div class="panel-box p-4 rounded relative">
                                 <div id="battleControlsBlocker" class="absolute inset-0 bg-black/80 z-20 flex items-center justify-center text-xs text-gray-500 hidden">請先選擇介入陣營</div>
-                                <h4 class="text-yellow-500 font-bold mb-2 text-sm">技能 (Skills)</h4>
+                                <h4 class="text-yellow-500 font-bold mb-2 text-sm">技能</h4>
                                 <div id="battleSkillButtons" class="grid grid-cols-2 gap-2 mb-4"></div>
                                 <button id="btnAttack" onclick="performAttack()" class="w-full h-16 bg-red-900 border-2 border-red-500 text-white font-bold text-lg relative overflow-hidden active:scale-95 transition-transform rounded flex flex-col items-center justify-center">
-                                    <span class="z-10 relative">攻擊目標 (Attack)</span>
+                                    <span class="z-10 relative">攻擊目標</span>
                                     <span class="text-[10px] text-red-300 font-mono mt-1">冷卻: 20s (1回合)</span>
                                 </button>
                                 <div class="cooldown-bar-container rounded"><div id="cooldownBar" class="cooldown-bar-fill"></div></div>
@@ -355,7 +360,7 @@
                     <div class="flex gap-4 mb-6">
                         <img id="modalAvatar" src="" class="w-24 h-24 rounded border-2 border-gray-600 object-cover bg-gray-900">
                         <div>
-                            <h3 id="modalName" class="text-2xl font-bold text-white mb-1">NAME</h3>
+                            <h3 id="modalName" class="text-2xl font-bold text-white mb-1">姓名</h3>
                             <div class="mb-2"><span id="modalTitle" class="text-xs text-orange-400 border border-orange-900 px-2 py-0.5 rounded bg-black"></span></div>
                             <span id="modalFaction" class="text-xs border px-2 py-0.5 rounded"></span>
                             <a id="modalPlurk" href="#" target="_blank" class="text-xs text-blue-400 ml-2 hover:underline">Plurk</a>
@@ -373,6 +378,21 @@
     </main>
 
     <script src="js/gamedata.js"></script>
-    <script src="js/game.js"></script>
+    <script src="js/game.js?v=2"></script>
+    <div id="systemModal" class="fixed inset-0 modal-overlay hidden z-[110] flex items-center justify-center p-4">
+        <div class="panel-box bg-black max-w-sm w-full rounded-lg border border-orange-500 shadow-[0_0_20px_rgba(255,170,0,0.3)] p-6 text-center relative">
+            <h3 id="sysModalTitle" class="text-xl font-bold mb-4 text-white tracking-widest">系統通知</h3>
+            
+            <div id="sysModalIcon" class="text-4xl mb-4 text-orange-500 animate-pulse">
+                <i class="fas fa-exclamation-circle"></i>
+            </div>
+            
+            <p id="sysModalMsg" class="text-sm text-gray-300 mb-6 whitespace-pre-wrap leading-relaxed font-mono">...</p>
+            
+            <button id="sysModalBtn" onclick="closeSystemModal()" class="btn-tech px-6 py-2 w-full hover:bg-orange-900 transition-colors">
+                確認
+            </button>
+        </div>
+    </div>
 </body>
 </html>
